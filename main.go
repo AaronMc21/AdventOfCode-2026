@@ -1,7 +1,12 @@
 package main
 
-import "fmt"
+import (
+	"aoc26/proc"
+	"fmt"
+)
 
 func main() {
-	fmt.Println("Hello, Advent of Code 2026!")
+	fmt.Printf("Day 1 - Part 1 = %s\n", proc.Day1Part1())
+	fmt.Printf("Day 1 - Part 2 = %s\n", proc.Day1Part2())
+
 }
